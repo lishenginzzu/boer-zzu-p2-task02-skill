@@ -1,0 +1,219 @@
+{
+  "nature": {
+    "description": "Nature Portfolio single/1.5/double column standard (Arial/Helvetica, crisp 300-600 DPI, clean open spines)",
+    "column_widths_mm": {
+      "single": 89,
+      "one_and_half": 120,
+      "double": 183
+    },
+    "default_aspect_ratio": 0.68,
+    "font_sizes": {
+      "title": 8.0,
+      "axis_label": 7.5,
+      "tick_label": 6.5,
+      "legend": 6.5,
+      "annotation": 6.5,
+      "panel_label": 9.0
+    },
+    "line_widths": {
+      "axis": 0.6,
+      "data": 1.2,
+      "error_bar": 0.8,
+      "grid": 0.4
+    },
+    "spines": {
+      "top": false,
+      "right": false
+    },
+    "tick_direction": "out",
+    "dpi": 300,
+    "default_palette": "npg",
+    "prefer_cjk": false
+  },
+  "science": {
+    "description": "AAAS Science column widths and compact sans-serif typography",
+    "column_widths_mm": {
+      "single": 55,
+      "one_and_half": 120,
+      "double": 175
+    },
+    "default_aspect_ratio": 0.72,
+    "font_sizes": {
+      "title": 8.0,
+      "axis_label": 7.0,
+      "tick_label": 6.5,
+      "legend": 6.0,
+      "annotation": 6.0,
+      "panel_label": 9.0
+    },
+    "line_widths": {
+      "axis": 0.6,
+      "data": 1.1,
+      "error_bar": 0.8,
+      "grid": 0.4
+    },
+    "spines": {
+      "top": false,
+      "right": false
+    },
+    "tick_direction": "out",
+    "dpi": 300,
+    "default_palette": "okabe_ito",
+    "prefer_cjk": false
+  },
+  "cell": {
+    "description": "Cell Press figure layout (85mm single / 174mm double, clean readable typography)",
+    "column_widths_mm": {
+      "single": 85,
+      "one_and_half": 114,
+      "double": 174
+    },
+    "default_aspect_ratio": 0.68,
+    "font_sizes": {
+      "title": 8.5,
+      "axis_label": 8.0,
+      "tick_label": 7.0,
+      "legend": 7.0,
+      "annotation": 6.5,
+      "panel_label": 10.0
+    },
+    "line_widths": {
+      "axis": 0.7,
+      "data": 1.3,
+      "error_bar": 0.9,
+      "grid": 0.4
+    },
+    "spines": {
+      "top": false,
+      "right": false
+    },
+    "tick_direction": "out",
+    "dpi": 300,
+    "default_palette": "wong",
+    "prefer_cjk": false
+  },
+  "ieee": {
+    "description": "IEEE Transactions two-column standard (3.5 in / 88.9mm single, 7.16 in / 181.9mm double)",
+    "column_widths_mm": {
+      "single": 88.9,
+      "one_and_half": 135.0,
+      "double": 181.9
+    },
+    "default_aspect_ratio": 0.65,
+    "font_sizes": {
+      "title": 8.5,
+      "axis_label": 8.0,
+      "tick_label": 7.0,
+      "legend": 7.0,
+      "annotation": 7.0,
+      "panel_label": 9.0
+    },
+    "line_widths": {
+      "axis": 0.7,
+      "data": 1.3,
+      "error_bar": 0.9,
+      "grid": 0.4
+    },
+    "spines": {
+      "top": true,
+      "right": true
+    },
+    "tick_direction": "in",
+    "dpi": 600,
+    "default_palette": "tol_bright",
+    "prefer_cjk": false
+  },
+  "acs": {
+    "description": "ACS Publications standard (84mm single / 178mm double, crisp high-contrast lines)",
+    "column_widths_mm": {
+      "single": 84,
+      "one_and_half": 130,
+      "double": 178
+    },
+    "default_aspect_ratio": 0.70,
+    "font_sizes": {
+      "title": 8.5,
+      "axis_label": 8.0,
+      "tick_label": 7.0,
+      "legend": 7.0,
+      "annotation": 6.5,
+      "panel_label": 9.5
+    },
+    "line_widths": {
+      "axis": 0.75,
+      "data": 1.3,
+      "error_bar": 0.9,
+      "grid": 0.4
+    },
+    "spines": {
+      "top": true,
+      "right": true
+    },
+    "tick_direction": "in",
+    "dpi": 600,
+    "default_palette": "okabe_ito",
+    "prefer_cjk": false
+  },
+  "cn_journal": {
+    "description": "Chinese core academic journal standard (CJK-first font stack, 80mm single / 170mm double)",
+    "column_widths_mm": {
+      "single": 80,
+      "one_and_half": 125,
+      "double": 170
+    },
+    "default_aspect_ratio": 0.70,
+    "font_sizes": {
+      "title": 9.5,
+      "axis_label": 8.5,
+      "tick_label": 7.5,
+      "legend": 7.5,
+      "annotation": 7.0,
+      "panel_label": 10.5
+    },
+    "line_widths": {
+      "axis": 0.7,
+      "data": 1.3,
+      "error_bar": 0.9,
+      "grid": 0.4
+    },
+    "spines": {
+      "top": false,
+      "right": false
+    },
+    "tick_direction": "out",
+    "dpi": 300,
+    "default_palette": "okabe_ito",
+    "prefer_cjk": true
+  },
+  "presentation": {
+    "description": "Academic slide / poster figure preset (larger readable fonts, 16:9 friendly widths)",
+    "column_widths_mm": {
+      "single": 140,
+      "one_and_half": 180,
+      "double": 240
+    },
+    "default_aspect_ratio": 0.58,
+    "font_sizes": {
+      "title": 13.0,
+      "axis_label": 11.5,
+      "tick_label": 10.0,
+      "legend": 10.0,
+      "annotation": 9.5,
+      "panel_label": 14.0
+    },
+    "line_widths": {
+      "axis": 1.0,
+      "data": 2.0,
+      "error_bar": 1.3,
+      "grid": 0.5
+    },
+    "spines": {
+      "top": false,
+      "right": false
+    },
+    "tick_direction": "out",
+    "dpi": 300,
+    "default_palette": "okabe_ito",
+    "prefer_cjk": false
+  }
+}

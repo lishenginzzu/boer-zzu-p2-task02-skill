@@ -1,0 +1,73 @@
+{
+  "output_stem": "demo_il6_figure",
+  "journal_preset": "nature",
+  "column_width": "double",
+  "palette": "npg",
+  "dpi": 300,
+  "transparent_bg": false,
+  "prefer_cjk": true,
+  "layout": {
+    "nrows": 1,
+    "ncols": 2
+  },
+  "panels": [
+    {
+      "id": "A",
+      "type": "bar",
+      "data_file": "sample_data.csv",
+      "filter": {
+        "column": "panel",
+        "equals": "A"
+      },
+      "x_col": "condition",
+      "y_col": "il6_pg_ml",
+      "group_col": "group",
+      "error_col": "sd_pg_ml",
+      "error_type": "SD",
+      "n_col": "n",
+      "unit": "pg/mL",
+      "x_label": "实验分组 (Condition)",
+      "y_label": "IL-6 浓度 (pg/mL)",
+      "title": "分组 IL-6 水平 (mean ± SD)",
+      "legend": {
+        "show": true,
+        "mode": "series",
+        "loc": "upper right"
+      },
+      "annotations": {
+        "significance": [
+          {
+            "x1": "基线 (Baseline)",
+            "x2": "高剂量 (High)",
+            "label": "p < 0.001 (***)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "B",
+      "type": "line",
+      "data_file": "sample_data.csv",
+      "filter": {
+        "column": "panel",
+        "equals": "B"
+      },
+      "x_col": "dose_uM",
+      "y_col": "il6_pg_ml",
+      "group_col": "group",
+      "error_col": "sd_pg_ml",
+      "error_type": "SD",
+      "n_col": "n",
+      "unit": "pg/mL",
+      "x_scale": "log",
+      "x_label": "药物浓度 (μM, log)",
+      "y_label": "IL-6 浓度 (pg/mL)",
+      "title": "剂量-反应曲线 (Dose-Response)",
+      "legend": {
+        "show": true,
+        "mode": "series",
+        "loc": "upper right"
+      }
+    }
+  ]
+}

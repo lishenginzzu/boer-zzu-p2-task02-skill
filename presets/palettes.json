@@ -1,0 +1,98 @@
+{
+  "okabe_ito": {
+    "name": "Okabe-Ito Colorblind-Safe Palette",
+    "source": "Okabe, M. & Ito, K. (2008). Color Universal Design (CUD): How to make figures and presentations that are friendly to Colorblind people.",
+    "colorblind_safe": true,
+    "grayscale_friendly": true,
+    "colors": [
+      "#0072B2",
+      "#E69F00",
+      "#009E73",
+      "#D55E00",
+      "#CC79A7",
+      "#56B4E9",
+      "#F0E442",
+      "#000000"
+    ],
+    "hatches": ["", "//", "..", "\\\\", "xx", "++", "--", "oo"]
+  },
+  "npg": {
+    "name": "Nature Publishing Group (NPG) Inspired",
+    "source": "Adapted from ggsci NPG palette (Nan Xiao, CRAN ggsci).",
+    "colorblind_safe": true,
+    "grayscale_friendly": false,
+    "colors": [
+      "#3C5488",
+      "#E64B35",
+      "#00A087",
+      "#4DBBD5",
+      "#F39B7F",
+      "#8491B4",
+      "#91D1C2",
+      "#7E6148"
+    ],
+    "hatches": ["", "//", "..", "\\\\", "xx", "++", "--", "oo"]
+  },
+  "wong": {
+    "name": "Wong Nature Methods Points of Significance",
+    "source": "Wong, B. (2011). Points of view: Color blindness. Nature Methods, 8(6), 441.",
+    "colorblind_safe": true,
+    "grayscale_friendly": true,
+    "colors": [
+      "#000000",
+      "#E69F00",
+      "#56B4E9",
+      "#009E73",
+      "#F0E442",
+      "#0072B2",
+      "#D55E00",
+      "#CC79A7"
+    ],
+    "hatches": ["", "//", "..", "\\\\", "xx", "++", "--", "oo"]
+  },
+  "tol_bright": {
+    "name": "Paul Tol Bright Qualitative Scheme",
+    "source": "Tol, P. (2021). Colour Schemes. SRON Technical Note SRON/EPS/TN/09-002.",
+    "colorblind_safe": true,
+    "grayscale_friendly": true,
+    "colors": [
+      "#4477AA",
+      "#EE6677",
+      "#228833",
+      "#CCBB44",
+      "#66CCEE",
+      "#AA3377",
+      "#BBBBBB"
+    ],
+    "hatches": ["", "//", "..", "\\\\", "xx", "++", "--"]
+  },
+  "viridis_discrete": {
+    "name": "Viridis Perceptually Uniform Discrete",
+    "source": "Smith, N., van der Walt, S. & Firing, E. (2015). Matplotlib Viridis colormap.",
+    "colorblind_safe": true,
+    "grayscale_friendly": true,
+    "colors": [
+      "#440154",
+      "#414487",
+      "#2A788E",
+      "#22A884",
+      "#7AD151",
+      "#FDE725"
+    ],
+    "hatches": ["", "//", "..", "\\\\", "xx", "++"]
+  },
+  "grayscale_safe": {
+    "name": "Monochrome Print & Photocopy Safe",
+    "source": "Designed for strict B&W journal print with distinct luminance steps and hatch patterns.",
+    "colorblind_safe": true,
+    "grayscale_friendly": true,
+    "colors": [
+      "#1A1A1A",
+      "#595959",
+      "#8C8C8C",
+      "#BFBFBF",
+      "#E6E6E6"
+    ],
+    "hatches": ["", "//", "\\\\", "xx", ".."]
+  }
+}
